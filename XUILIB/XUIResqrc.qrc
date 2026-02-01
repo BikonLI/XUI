@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/xui">
+        <file>res/xui-1024.png</file>
+    </qresource>
+</RCC>
